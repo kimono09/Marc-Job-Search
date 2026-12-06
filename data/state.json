@@ -599,8 +599,8 @@
    "jm": null,
    "scored": false,
    "last_seen": "2026-12-05",
-   "misses": 1,
-   "closed": false,
+   "misses": 2,
+   "closed": true,
    "t": "Full time Content Creator & Creative",
    "e": "Emerald Hospitality Group",
    "sal": "£400,000",
@@ -692,7 +692,7 @@
  "watch": {
   "https://jobs.dishoom.com/": "42e76f369be44a84e302bbda4d24a6f543ce0958",
   "https://careers.ottolenghi.co.uk/": "4a0ad5d8976a9f7886658154cf3443c998c28685",
-  "https://pizzapilgrims.teamtailor.com/": "04b7aef67cbacc68a38f96095e6a6a2fcd7738df",
+  "https://pizzapilgrims.teamtailor.com/": "cc444e5a7aa362a33bd316c68d19060e5a8c4608",
   "https://careers.hshgroup.com/ThePeninsula/": "e1361490a6ec85f67a735de8ff5699ac1cc7c5af",
   "https://jobs.nationaltheatre.org.uk/": "79d1ea17b9aa43f9dfa7215fa3220e478778bde9"
  }
