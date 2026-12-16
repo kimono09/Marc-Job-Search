@@ -519,8 +519,8 @@
    "jm": null,
    "scored": false,
    "last_seen": "2026-12-15",
-   "misses": 1,
-   "closed": false,
+   "misses": 2,
+   "closed": true,
    "t": "Social Media Manager - Luxury FMCG / Hospitality",
    "e": "Progresso Search",
    "sal": "£33,000–£40,000",
@@ -707,8 +707,8 @@
  },
  "watch": {
   "https://jobs.dishoom.com/": "42e76f369be44a84e302bbda4d24a6f543ce0958",
-  "https://careers.ottolenghi.co.uk/": "d9951d46865e67c6ef99da0f9b10a3799b1700a3",
-  "https://pizzapilgrims.teamtailor.com/": "0740629f701c9b74f21ce414b3e0ceccc4492af6",
+  "https://careers.ottolenghi.co.uk/": "12c1ee195e39761e2de6c174d0c8313eb98dcc14",
+  "https://pizzapilgrims.teamtailor.com/": "2b5221d8de7852f9b00b6c05c639559f682c3698",
   "https://careers.hshgroup.com/ThePeninsula/": "e1361490a6ec85f67a735de8ff5699ac1cc7c5af",
   "https://jobs.nationaltheatre.org.uk/": "fc92a9c9f055905d1ffc269198fb5079159fb72b"
  }
