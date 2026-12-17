@@ -535,8 +535,8 @@
    "jm": null,
    "scored": false,
    "last_seen": "2026-12-16",
-   "misses": 1,
-   "closed": false,
+   "misses": 2,
+   "closed": true,
    "t": "Brand and Marketing Manager",
    "e": "EdenMarsh",
    "sal": "£55,000–£60,000",
@@ -679,8 +679,8 @@
    "jm": null,
    "scored": false,
    "last_seen": "2026-12-16",
-   "misses": 1,
-   "closed": false,
+   "misses": 2,
+   "closed": true,
    "t": "Content Creator / Videographer - CEO Personal Brand",
    "e": "Handle Recruitment",
    "sal": "£40,000–£50,000",
@@ -707,9 +707,9 @@
  },
  "watch": {
   "https://jobs.dishoom.com/": "42e76f369be44a84e302bbda4d24a6f543ce0958",
-  "https://careers.ottolenghi.co.uk/": "1be2c459a26f0cd5752d4cdc4379af2454a60f2b",
+  "https://careers.ottolenghi.co.uk/": "f32f3c9f8692bea58bea10e530e1ef7fdc4a0e3c",
   "https://pizzapilgrims.teamtailor.com/": "2b5221d8de7852f9b00b6c05c639559f682c3698",
   "https://careers.hshgroup.com/ThePeninsula/": "e1361490a6ec85f67a735de8ff5699ac1cc7c5af",
-  "https://jobs.nationaltheatre.org.uk/": "fc92a9c9f055905d1ffc269198fb5079159fb72b"
+  "https://jobs.nationaltheatre.org.uk/": "5b6f38d80f62c741b992717d7fb7bcd1230c56e0"
  }
 }
